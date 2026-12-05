@@ -1,0 +1,1 @@
+"""API routers for products, sales transactions, and reporting."""

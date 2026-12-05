@@ -1,0 +1,1 @@
+"""Backend package for the Web-Based POS & Receipt Processing System."""
