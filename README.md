@@ -45,7 +45,7 @@ pos-receipt-system/
 │   │   └── ...              # POS UI components, scanner, cart, ledger, and receipt view
 │   └── ...                  # Vite + TypeScript config
 └── README.md
-
+```
 
 Local Setup
 1. Backend (FastAPI)
