@@ -8,7 +8,8 @@ import type {
   StoreConfig,
 } from './types';
 
-const API_BASE = '/api';
+const rawApiBase = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.trim();
+const API_BASE = rawApiBase ? rawApiBase.replace(/\/+$/, '') : '/api';
 
 async function parseResponse<T>(res: Response): Promise<T> {
   if (!res.ok) {
