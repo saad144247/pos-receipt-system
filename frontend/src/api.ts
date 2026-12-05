@@ -8,7 +8,13 @@ import type {
   StoreConfig,
 } from './types';
 
-const rawApiBase = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.trim();
+type ViteEnvMeta = ImportMeta & {
+  env?: {
+    VITE_API_BASE_URL?: string;
+  };
+};
+
+const rawApiBase = (import.meta as ViteEnvMeta).env?.VITE_API_BASE_URL?.trim();
 const API_BASE = rawApiBase ? rawApiBase.replace(/\/+$/, '') : '/api';
 
 async function parseResponse<T>(res: Response): Promise<T> {
